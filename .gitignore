@@ -1,0 +1,9 @@
+# build output
+app/Powerlens.app/
+*.app/
+
+# monitor logs when run from the repo
+power_data/
+
+__pycache__/
+.DS_Store
